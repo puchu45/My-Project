@@ -1,4 +1,4 @@
-# 🎵 Spotify Clone (Basic Version)
+# Spotify Clone (Basic Version)
 
 A simple **Spotify-like music player** built using **HTML, CSS, and JavaScript**.  
 This project is beginner-friendly and helps understand the basics of a music player.
