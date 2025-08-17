@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Spotify Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>🎵 MySpotify</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Search</a>
+      <a href="#">Library</a>
+    </nav>
+  </header>
+
+  <!-- Playlist -->
+  <div class="playlist">
+    <h2>My Playlist</h2>
+    <ul id="songList">
+      <li onclick="playSong('song1.mp3')">Song 1</li>
+      <li onclick="playSong('song2.mp3')">Song 2</li>
+      <li onclick="playSong('song3.mp3')">Song 3</li>
+    </ul>
+  </div>
+
+  <!-- Music Player -->
+  <div class="player">
+    <p id="currentSong">No song playing</p>
+    <button onclick="togglePlay()">▶ Play</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
